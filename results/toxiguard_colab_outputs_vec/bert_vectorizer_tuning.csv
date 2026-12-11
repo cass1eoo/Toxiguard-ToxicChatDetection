@@ -1,0 +1,45 @@
+vectors,classifier,params,val_macro_f1,fit_sec
+frozen,LogReg,"{'C': 0.001, 'class_weight': None}",0.7500094837352373,10.032403945922852
+frozen,LogReg,"{'C': 0.001, 'class_weight': 'balanced'}",0.6838315761712566,11.752297401428223
+frozen,LogReg,"{'C': 0.003, 'class_weight': None}",0.7604329225464782,13.575604438781738
+frozen,LogReg,"{'C': 0.003, 'class_weight': 'balanced'}",0.694649061467583,12.968807935714722
+frozen,LogReg,"{'C': 0.01, 'class_weight': None}",0.7670380623415034,16.26639699935913
+frozen,LogReg,"{'C': 0.01, 'class_weight': 'balanced'}",0.6957882098049869,17.722471237182617
+frozen,LogReg,"{'C': 0.03, 'class_weight': None}",0.7648470002990061,23.626886129379272
+frozen,LogReg,"{'C': 0.03, 'class_weight': 'balanced'}",0.6909668529423401,26.711722135543823
+frozen,LogReg,"{'C': 0.1, 'class_weight': None}",0.7629989427483154,30.497146606445312
+frozen,LogReg,"{'C': 0.1, 'class_weight': 'balanced'}",0.6843307067790987,33.87193298339844
+frozen,LogReg,"{'C': 1, 'class_weight': None}",0.7536815680478268,48.62802839279175
+frozen,LogReg,"{'C': 1, 'class_weight': 'balanced'}",0.6707429259952079,52.02207326889038
+frozen,LogReg,"{'C': 10, 'class_weight': None}",0.7551298851914219,49.468008279800415
+frozen,LogReg,"{'C': 10, 'class_weight': 'balanced'}",0.6698357856505123,54.36785888671875
+frozen,FFNN,"{'hidden_layer_sizes': (256,), 'alpha': 0.0001}",0.774465518789621,9.821943283081055
+frozen,FFNN,"{'hidden_layer_sizes': (256,), 'alpha': 0.01}",0.7699240326062815,12.27316927909851
+frozen,FFNN,"{'hidden_layer_sizes': (256,), 'alpha': 0.1}",0.7639302460589039,15.705563068389893
+frozen,FFNN,"{'hidden_layer_sizes': (256,), 'alpha': 1.0}",0.7718470334007383,16.66628408432007
+frozen,FFNN,"{'hidden_layer_sizes': (512, 256), 'alpha': 0.0001}",0.758633587424097,37.623602867126465
+frozen,FFNN,"{'hidden_layer_sizes': (512, 256), 'alpha': 0.01}",0.7655214615134932,30.62478756904602
+frozen,FFNN,"{'hidden_layer_sizes': (512, 256), 'alpha': 0.1}",0.7685722936780641,36.888057470321655
+frozen,FFNN,"{'hidden_layer_sizes': (512, 256), 'alpha': 1.0}",0.7669768212816863,36.88484191894531
+finetuned,LogReg,"{'C': 0.001, 'class_weight': None}",0.8398748112042357,23.801708698272705
+finetuned,LogReg,"{'C': 0.001, 'class_weight': 'balanced'}",0.8087211705993218,17.433655977249146
+finetuned,LogReg,"{'C': 0.003, 'class_weight': None}",0.839392542296788,27.82310175895691
+finetuned,LogReg,"{'C': 0.003, 'class_weight': 'balanced'}",0.8069600086145314,25.378790616989136
+finetuned,LogReg,"{'C': 0.01, 'class_weight': None}",0.8385420937924597,29.688595294952393
+finetuned,LogReg,"{'C': 0.01, 'class_weight': 'balanced'}",0.8058794363705997,31.446163177490234
+finetuned,LogReg,"{'C': 0.03, 'class_weight': None}",0.8376599536514635,40.51771306991577
+finetuned,LogReg,"{'C': 0.03, 'class_weight': 'balanced'}",0.8040975990389456,35.157567501068115
+finetuned,LogReg,"{'C': 0.1, 'class_weight': None}",0.8295704877456561,44.58643984794617
+finetuned,LogReg,"{'C': 0.1, 'class_weight': 'balanced'}",0.8007177826480645,47.8867552280426
+finetuned,LogReg,"{'C': 1, 'class_weight': None}",0.8138882722590765,85.47045731544495
+finetuned,LogReg,"{'C': 1, 'class_weight': 'balanced'}",0.7900384106430275,97.46100544929504
+finetuned,LogReg,"{'C': 10, 'class_weight': None}",0.7943690478172742,174.5760908126831
+finetuned,LogReg,"{'C': 10, 'class_weight': 'balanced'}",0.7706998374515178,173.15277981758118
+finetuned,FFNN,"{'hidden_layer_sizes': (256,), 'alpha': 0.0001}",0.8358178980648119,16.83760356903076
+finetuned,FFNN,"{'hidden_layer_sizes': (256,), 'alpha': 0.01}",0.8381779246383243,13.07311749458313
+finetuned,FFNN,"{'hidden_layer_sizes': (256,), 'alpha': 0.1}",0.8354762042750514,13.634546995162964
+finetuned,FFNN,"{'hidden_layer_sizes': (256,), 'alpha': 1.0}",0.8416087580148972,273.14366149902344
+finetuned,FFNN,"{'hidden_layer_sizes': (512, 256), 'alpha': 0.0001}",0.8311759104563554,30.23556685447693
+finetuned,FFNN,"{'hidden_layer_sizes': (512, 256), 'alpha': 0.01}",0.8340855327163739,30.069995403289795
+finetuned,FFNN,"{'hidden_layer_sizes': (512, 256), 'alpha': 0.1}",0.8370590083937589,30.603059768676758
+finetuned,FFNN,"{'hidden_layer_sizes': (512, 256), 'alpha': 1.0}",0.8345526138675565,35.42126226425171

@@ -1,0 +1,13 @@
+item,value
+raw utterances (all 3 files),"44,869"
+raw labeled utterances (train + valid files),"35,895"
+removed labeled rows: empty,8
+removed labeled rows: spreadsheet errors,13
+removed unlabeled (test-file) rows: empty + errors,3
+labeled utterances kept,"35,874"
+matches (labeled data only),"1,917"
+conversations (labeled data only),"10,900"
+"matches / conversations (all data, incl. unlabeled)","1,921 / 12,152"
+train / val / test messages,"25,107 / 5,391 / 5,376"
+median words per message,2
+messages with >=1 context line,72.9%

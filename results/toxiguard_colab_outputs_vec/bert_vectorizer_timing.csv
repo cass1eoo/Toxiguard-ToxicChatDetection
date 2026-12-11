@@ -1,0 +1,5 @@
+model,best_params,val_macro_f1,embed_ms_per_msg,clf_ms_per_msg,infer_ms_per_msg
+Frozen BERT vectors + LogReg,"{'C': 0.01, 'class_weight': None}",0.7670380623415034,0.26462395631131674,0.007014588585921696,0.27163854489723843
+Frozen BERT vectors + FFNN,"{'hidden_layer_sizes': (256,), 'alpha': 0.0001}",0.774465518789621,0.26462395631131674,0.009046246608098349,0.2736702029194151
+Fine-tuned BERT vectors + LogReg,"{'C': 0.001, 'class_weight': None}",0.8398748112042357,0.2935504363406272,0.006608487594695319,0.30015892393532256
+Fine-tuned BERT vectors + FFNN,"{'hidden_layer_sizes': (256,), 'alpha': 1.0}",0.8416087580148972,0.2935504363406272,0.35942177332582925,0.6529722096664565

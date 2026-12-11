@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+*.joblib
+data/raw/
+data/processed/conda_labeled_clean.csv

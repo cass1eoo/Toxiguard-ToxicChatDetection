@@ -1,0 +1,380 @@
+{
+ "best": "ToxiGuard hybrid (BERT + LogReg)",
+ "rows": {
+  "Detoxify (off-the-shelf)": {
+   "macro_f1": 0.397,
+   "F1_I": 0.0,
+   "toxic_F1": 0.611,
+   "capture@top20%": 0.613,
+   "per_match_capture@20%": 0.55,
+   "precision@500": 0.852,
+   "R_I": 0.0
+  },
+  "Lexicon + VADER": {
+   "macro_f1": 0.592,
+   "F1_I": 0.05,
+   "toxic_F1": 0.623,
+   "capture@top20%": 0.595,
+   "per_match_capture@20%": 0.525,
+   "precision@500": 0.652,
+   "R_I": 0.032
+  },
+  "TF-IDF + k-NN": {
+   "macro_f1": 0.762,
+   "F1_I": 0.669,
+   "toxic_F1": 0.701,
+   "capture@top20%": 0.757,
+   "per_match_capture@20%": 0.635,
+   "precision@500": 0.944,
+   "R_I": 0.559
+  },
+  "TF-IDF + Complement NB": {
+   "macro_f1": 0.77,
+   "F1_I": 0.644,
+   "toxic_F1": 0.756,
+   "capture@top20%": 0.747,
+   "per_match_capture@20%": 0.63,
+   "precision@500": 0.978,
+   "R_I": 0.615
+  },
+  "Frozen BERT vectors + FFNN": {
+   "macro_f1": 0.781,
+   "F1_I": 0.704,
+   "toxic_F1": 0.766,
+   "capture@top20%": 0.772,
+   "per_match_capture@20%": 0.659,
+   "precision@500": 0.954,
+   "R_I": 0.594
+  },
+  "Frozen BERT vectors + LogReg": {
+   "macro_f1": 0.786,
+   "F1_I": 0.71,
+   "toxic_F1": 0.772,
+   "capture@top20%": 0.772,
+   "per_match_capture@20%": 0.655,
+   "precision@500": 0.95,
+   "R_I": 0.615
+  },
+  "TF-IDF + LogReg + context": {
+   "macro_f1": 0.834,
+   "F1_I": 0.724,
+   "toxic_F1": 0.832,
+   "capture@top20%": 0.845,
+   "per_match_capture@20%": 0.691,
+   "precision@500": 0.978,
+   "R_I": 0.635
+  },
+  "TF-IDF + LogReg": {
+   "macro_f1": 0.84,
+   "F1_I": 0.745,
+   "toxic_F1": 0.832,
+   "capture@top20%": 0.855,
+   "per_match_capture@20%": 0.695,
+   "precision@500": 0.98,
+   "R_I": 0.635
+  },
+  "TF-IDF + FFNN": {
+   "macro_f1": 0.842,
+   "F1_I": 0.738,
+   "toxic_F1": 0.828,
+   "capture@top20%": 0.835,
+   "per_match_capture@20%": 0.685,
+   "precision@500": 0.978,
+   "R_I": 0.638
+  },
+  "Fine-tuned BERT vectors + LogReg": {
+   "macro_f1": 0.852,
+   "F1_I": 0.764,
+   "toxic_F1": 0.852,
+   "capture@top20%": 0.859,
+   "per_match_capture@20%": 0.689,
+   "precision@500": 0.968,
+   "R_I": 0.724
+  },
+  "TF-IDF + Linear SVM + context": {
+   "macro_f1": 0.853,
+   "F1_I": 0.743,
+   "toxic_F1": 0.851,
+   "capture@top20%": 0.857,
+   "per_match_capture@20%": 0.696,
+   "precision@500": 0.98,
+   "R_I": 0.712
+  },
+  "TF-IDF + Linear SVM": {
+   "macro_f1": 0.854,
+   "F1_I": 0.742,
+   "toxic_F1": 0.852,
+   "capture@top20%": 0.856,
+   "per_match_capture@20%": 0.698,
+   "precision@500": 0.98,
+   "R_I": 0.712
+  },
+  "Fine-tuned BERT vectors + FFNN": {
+   "macro_f1": 0.855,
+   "F1_I": 0.768,
+   "toxic_F1": 0.853,
+   "capture@top20%": 0.857,
+   "per_match_capture@20%": 0.69,
+   "precision@500": 0.968,
+   "R_I": 0.724
+  },
+  "DistilBERT": {
+   "macro_f1": 0.856,
+   "F1_I": 0.765,
+   "toxic_F1": 0.855,
+   "capture@top20%": 0.862,
+   "per_match_capture@20%": 0.695,
+   "precision@500": 0.966,
+   "R_I": 0.729
+  },
+  "ToxiGuard hybrid (BERT + LogReg)": {
+   "macro_f1": 0.858,
+   "F1_I": 0.777,
+   "toxic_F1": 0.86,
+   "capture@top20%": 0.863,
+   "per_match_capture@20%": 0.701,
+   "precision@500": 0.982,
+   "R_I": 0.729
+  },
+  "DistilBERT + context": {
+   "macro_f1": 0.859,
+   "F1_I": 0.77,
+   "toxic_F1": 0.862,
+   "capture@top20%": 0.865,
+   "per_match_capture@20%": 0.699,
+   "precision@500": 0.972,
+   "R_I": 0.691
+  }
+ },
+ "ci": {
+  "Lexicon + VADER": [
+   0.575,
+   0.608
+  ],
+  "Detoxify (off-the-shelf)": [
+   0.387,
+   0.405
+  ],
+  "TF-IDF + LogReg": [
+   0.815,
+   0.862
+  ],
+  "TF-IDF + Linear SVM": [
+   0.831,
+   0.873
+  ],
+  "TF-IDF + Linear SVM + context": [
+   0.828,
+   0.872
+  ],
+  "TF-IDF + FFNN": [
+   0.817,
+   0.863
+  ],
+  "DistilBERT": [
+   0.834,
+   0.874
+  ],
+  "DistilBERT + context": [
+   0.836,
+   0.877
+  ],
+  "ToxiGuard hybrid (BERT + LogReg)": [
+   0.836,
+   0.877
+  ],
+  "Frozen BERT vectors + LogReg": [
+   0.76,
+   0.809
+  ],
+  "Frozen BERT vectors + FFNN": [
+   0.754,
+   0.803
+  ],
+  "Fine-tuned BERT vectors + LogReg": [
+   0.83,
+   0.871
+  ],
+  "Fine-tuned BERT vectors + FFNN": [
+   0.834,
+   0.875
+  ]
+ },
+ "bert_vs_svm": [
+  0.002,
+  -0.009,
+  0.013
+ ],
+ "hyb_vs_bert": [
+  0.0023,
+  -0.001,
+  0.006
+ ],
+ "ctx_bert": 0.003,
+ "ctx_svm": -0.001,
+ "seen_I": 0.935,
+ "unseen_I": 0.613,
+ "unseen_I_bert": 0.613,
+ "speed_ratio": 8.9,
+ "svm_msgs_per_s": 35918,
+ "bert_runs": 20,
+ "bert_configs_seed42": 14,
+ "seed_extra_runs": 6,
+ "bert_best": {
+  "run_id": "ctx0_lr3e-05_ce",
+  "lr": 3e-05,
+  "loss": "ce",
+  "epoch": 3,
+  "val_macro_f1": 0.8431275960472864
+ },
+ "seed_sd_max": 0.0048,
+ "hl": {
+  "v1_rate": 0.89,
+  "v1_n": 200,
+  "v1_y": 178,
+  "v2_rate": 0.94,
+  "v2_y": 188,
+  "v2_n": 200,
+  "identity_share": 0.03434343434343434,
+  "identity_n": 34,
+  "flagged_n": 990,
+  "hybrid_weight": 0.8,
+  "hybrid_weight_curve": {
+   "0.0": 0.8198060271450593,
+   "0.1": 0.8243780288151525,
+   "0.2": 0.8299126075895855,
+   "0.3": 0.8346893270335127,
+   "0.4": 0.8399598898034079,
+   "0.5": 0.8431916369755201,
+   "0.6": 0.8445908197382959,
+   "0.7": 0.8448838402074036,
+   "0.8": 0.8450113533417586,
+   "0.9": 0.8432927761677829,
+   "1.0": 0.8431275960472864
+  },
+  "hybrid_mix": {
+   "n_val": 5391,
+   "disagree": 223,
+   "changed": 31,
+   "changed_hyb_right": 18,
+   "changed_bert_right": 9
+  }
+ },
+ "ffnn": {
+  "best_config": {
+   "hidden": 1024,
+   "depth": 2,
+   "dropout": 0.7,
+   "loss": "ce"
+  },
+  "epochs": 11,
+  "cv_macro_f1": 0.8333095070247255,
+  "cv_std": 0.010898180849868442,
+  "val_macro_f1": 0.8188664770806474,
+  "seed_range": 0.011680095909215371,
+  "n_features": 29177,
+  "infer_ms_per_msg": 0.0410959834144229,
+  "hardware": "CPU (2 threads)"
+ },
+ "ffnn_cv_configs": 22,
+ "ffnn_vs_svm": [
+  -0.012,
+  -0.022,
+  -0.002
+ ],
+ "ffnn_vs_lr": [
+  0.001,
+  -0.007,
+  0.008
+ ],
+ "hyb_vs_lr": [
+  0.018,
+  0.007,
+  0.029
+ ],
+ "unseen_I_all": {
+  "Lexicon + VADER": 0.046,
+  "TF-IDF + Linear SVM": 0.576,
+  "TF-IDF + LogReg": 0.47,
+  "TF-IDF + FFNN": 0.461,
+  "Frozen BERT vectors + LogReg": 0.429,
+  "Frozen BERT vectors + FFNN": 0.406,
+  "Fine-tuned BERT vectors + LogReg": 0.608,
+  "Fine-tuned BERT vectors + FFNN": 0.608,
+  "DistilBERT": 0.613,
+  "DistilBERT + context": 0.558,
+  "ToxiGuard hybrid (BERT + LogReg)": 0.613
+ },
+ "cv_best": {
+  "svm": 0.845,
+  "logreg": 0.832
+ },
+ "vec_models": [
+  "Frozen BERT vectors + FFNN",
+  "Frozen BERT vectors + LogReg",
+  "Fine-tuned BERT vectors + LogReg",
+  "Fine-tuned BERT vectors + FFNN"
+ ],
+ "vec_best": {
+  "frozen": "Frozen BERT vectors + FFNN",
+  "finetuned": "Fine-tuned BERT vectors + FFNN"
+ },
+ "val": {
+  "Detoxify (off-the-shelf)": 0.401,
+  "Lexicon + VADER": 0.599,
+  "TF-IDF + k-NN": 0.75,
+  "TF-IDF + Complement NB": 0.754,
+  "Frozen BERT vectors + LogReg": 0.767,
+  "Frozen BERT vectors + FFNN": 0.774,
+  "TF-IDF + LogReg + context": 0.814,
+  "TF-IDF + FFNN": 0.819,
+  "TF-IDF + LogReg": 0.82,
+  "TF-IDF + Linear SVM + context": 0.834,
+  "TF-IDF + Linear SVM": 0.834,
+  "Fine-tuned BERT vectors + LogReg": 0.84,
+  "DistilBERT + context": 0.84,
+  "Fine-tuned BERT vectors + FFNN": 0.842,
+  "DistilBERT": 0.843,
+  "ToxiGuard hybrid (BERT + LogReg)": 0.845
+ },
+ "vec_vs_bert": {
+  "Frozen BERT vectors + FFNN": [
+   -0.075,
+   -0.09,
+   -0.061
+  ],
+  "Frozen BERT vectors + LogReg": [
+   -0.07,
+   -0.085,
+   -0.054
+  ],
+  "Fine-tuned BERT vectors + LogReg": [
+   -0.004,
+   -0.009,
+   0.002
+  ],
+  "Fine-tuned BERT vectors + FFNN": [
+   -0.0,
+   -0.006,
+   0.006
+  ]
+ },
+ "vec_timing": {
+  "Frozen BERT vectors + LogReg": {
+   "best_params": "{'C': 0.01, 'class_weight': None}",
+   "val_macro_f1": 0.7670380623415034
+  },
+  "Frozen BERT vectors + FFNN": {
+   "best_params": "{'hidden_layer_sizes': (256,), 'alpha': 0.0001}",
+   "val_macro_f1": 0.774465518789621
+  },
+  "Fine-tuned BERT vectors + LogReg": {
+   "best_params": "{'C': 0.001, 'class_weight': None}",
+   "val_macro_f1": 0.8398748112042357
+  },
+  "Fine-tuned BERT vectors + FFNN": {
+   "best_params": "{'hidden_layer_sizes': (256,), 'alpha': 1.0}",
+   "val_macro_f1": 0.8416087580148972
+  }
+ }
+}

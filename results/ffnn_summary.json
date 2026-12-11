@@ -1,0 +1,16 @@
+{
+  "best_config": {
+    "hidden": 1024,
+    "depth": 2,
+    "dropout": 0.7,
+    "loss": "ce"
+  },
+  "epochs": 11,
+  "cv_macro_f1": 0.8333095070247255,
+  "cv_std": 0.010898180849868442,
+  "val_macro_f1": 0.8188664770806474,
+  "seed_range": 0.011680095909215371,
+  "n_features": 29177,
+  "infer_ms_per_msg": 0.0410959834144229,
+  "hardware": "CPU (2 threads)"
+}

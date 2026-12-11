@@ -1,0 +1,14 @@
+Final model (chosen on validation): ToxiGuard hybrid (BERT + LogReg). Test macro-F1 0.858 [0.836-0.877], implicit-toxicity F1 0.777.
+Baselines miss implicit toxicity: lexicon + VADER F1_I 0.05, Detoxify F1_I 0.00 (binary toxic-F1 0.61 vs 0.86 for the final model).
+DistilBERT vs. tuned linear SVM: +0.002 macro-F1 (paired 95% CI -0.009 to +0.013), at 9x the inference time (GPU vs CPU).
+Hybrid vs. DistilBERT: +0.0023 (CI -0.001 to +0.006): equivalent accuracy; the hybrid's value is explainability.
+Context: DistilBERT +0.0033, SVM -0.0011 macro-F1: no gain.
+Generalisation: implicit recall 93% on seen wording vs 61% on unseen wording.
+Moderation queue: top 20% of a global queue finds 86% of toxic messages (per-match 20% quota: 70%; lexicon 59%, Detoxify 61%).
+Highlights: v1 judged correct in 89% of 200 human-checked cases; v2 94% (188/200). Identity words appear in 3.4% of flagged highlights (fairness risk).
+Hybrid components on their own (test macro-F1): LogReg 0.840, DistilBERT 0.856, hybrid 0.858 (hybrid minus LogReg CI +0.007 to +0.029). On validation the hybrid changed DistilBERT's label for 31 of 5391 messages.
+Feed-forward network on TF-IDF: test macro-F1 0.842 vs linear SVM 0.854 (CI -0.022 to -0.002).
+Frozen BERT vectors + LogReg: test macro-F1 0.786, implicit F1 0.710 (minus DistilBERT CI -0.085 to -0.054).
+Frozen BERT vectors + FFNN: test macro-F1 0.781, implicit F1 0.704 (minus DistilBERT CI -0.090 to -0.061).
+Fine-tuned BERT vectors + LogReg: test macro-F1 0.852, implicit F1 0.764 (minus DistilBERT CI -0.009 to +0.002).
+Fine-tuned BERT vectors + FFNN: test macro-F1 0.855, implicit F1 0.768 (minus DistilBERT CI -0.006 to +0.006).
